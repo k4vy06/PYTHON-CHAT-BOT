@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JARVIS AI - Advanced Chatbot System</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Three.js Library for 3D Graphics -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+    <!-- Iron Man Loading Animation -->
+    <div class="iron-man-loader" id="ironManLoader">
+        <div class="arc-reactor">
+            <div class="arc-center"></div>
+            <div class="arc-ring arc-ring-1"></div>
+            <div class="arc-ring arc-ring-2"></div>
+            <div class="arc-ring arc-ring-3"></div>
+            <div class="arc-glow"></div>
+        </div>
+        <div class="loader-text">INITIALIZING J.A.R.V.I.S</div>
+        <div class="loader-percentage" id="loaderPercentage">0%</div>
+    </div>
+
+    <!-- Animated Background Particles -->
+    <div id="particleContainer"></div>
+
+    <!-- Background Radar Animation -->
+    <div class="background-radar">
+        <div class="radar-circle radar-1"></div>
+        <div class="radar-circle radar-2"></div>
+        <div class="radar-circle radar-3"></div>
+        <div class="radar-line radar-line-1"></div>
+        <div class="radar-line radar-line-2"></div>
+    </div>
+
+    <!-- System Header with Time and Status -->
+    <header class="system-header">
+        <div class="header-left">
+            <div class="system-title">
+                <span class="title-text">J.A.R.V.I.S</span>
+                <span class="subtitle-text">Just A Rather Very Intelligent System</span>
+            </div>
+        </div>
+        <div class="header-center">
+            <div class="time-display" id="timeDisplay">00:00:00</div>
+        </div>
+        <div class="header-right">
+            <div class="status-indicator">
+                <span class="status-dot"></span>
+                <span class="status-text">ONLINE</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <div class="main-container">
+        <!-- Video Display Container -->
+        <div class="ai-core-wrapper">
+            <video id="videoContainer" class="video-container" autoplay muted loop>
+                <source src="WhatsApp Video 2026-03-31 at 20.51.35.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <div class="core-label">AI CORE</div>
+        </div>
+
+        <!-- Equalizer Bars (Audio Visualizer) -->
+        <div class="equalizer-bars">
+            <div class="bar" style="animation-delay: 0s;"></div>
+            <div class="bar" style="animation-delay: 0.1s;"></div>
+            <div class="bar" style="animation-delay: 0.2s;"></div>
+            <div class="bar" style="animation-delay: 0.3s;"></div>
+            <div class="bar" style="animation-delay: 0.4s;"></div>
+            <div class="bar" style="animation-delay: 0.5s;"></div>
+            <div class="bar" style="animation-delay: 0.6s;"></div>
+        </div>
+    </div>
+
+    <!-- Chat Interface Panel -->
+    <div class="chat-panel glass-panel">
+        <!-- Boot Animation Message -->
+        <div class="chat-messages" id="chatMessages">
+            <div class="boot-sequence">
+                <div class="boot-line">INITIALIZING JARVIS SYSTEM...</div>
+                <div class="boot-line">LOADING NEURAL NETWORKS...</div>
+                <div class="boot-line">ESTABLISHING QUANTUM CONNECTION...</div>
+                <div class="boot-line">SYSTEM READY</div>
+            </div>
+        </div>
+
+        <!-- Chat Input Area -->
+        <div class="chat-input-area">
+            <div class="input-label">USER INPUT</div>
+            <div class="input-wrapper">
+                <input 
+                    type="text" 
+                    id="userInput" 
+                    class="user-input" 
+                    placeholder="Type your query here, sir..."
+                    autocomplete="off"
+                >
+                <button id="sendBtn" class="send-btn">
+                    <span class="send-icon">→</span>
+                </button>
+            </div>
+            <div class="typing-indicator" id="typingIndicator">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+        <!-- Suggested Queries for Python -->
+        <div class="suggestions-container">
+            <div class="suggestion-chip">How to reverse a list?</div>
+            <div class="suggestion-chip">Python Decorators</div>
+            <div class="suggestion-chip">List vs Tuples</div>
+            <div class="suggestion-chip">Async/Await in Python</div>
+        </div>
+    </div>
+
+    <!-- Neon Corner Decorations -->
+    <div class="corner corner-top-left"></div>
+    <div class="corner corner-top-right"></div>
+    <div class="corner corner-bottom-left"></div>
+    <div class="corner corner-bottom-right"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
